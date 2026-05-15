@@ -1,0 +1,101 @@
+{
+  "info": {
+    "_postman_id": "b86053bc-225b-4a5d-b54e-a67ca5a8d701",
+    "name": "phone-pe mern backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47594607",
+    "_collection_link": "https://go.postman.co/collection/47594607-b86053bc-225b-4a5d-b54e-a67ca5a8d701?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth-Routes",
+      "item": [
+        {
+          "name": "phone-pe backend",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "login-user",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "setmpin",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "Get Profile",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "TXN routes",
+      "item": [
+        {
+          "name": "txn-routes",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "get-history",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "wallet Routes",
+      "item": [
+        {
+          "name": "pay-bill",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "farmer Assistant",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000"
+        }
+      },
+      "response": []
+    }
+  ]
+}
